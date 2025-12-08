@@ -36,8 +36,6 @@ A modern and responsive personal portfolio website built to showcase my skills, 
 
 ---
 
-## 📸 Preview
-
 > Add screenshot here (optional)
 
 ---
@@ -68,4 +66,5 @@ npm install
 
 # Run the development server
 npm run dev
+
 
