@@ -34,12 +34,6 @@ A modern and responsive personal portfolio website built to showcase my skills, 
 - Projects  
 - Contact Me  
 
----
-
-> Add screenshot here (optional)
-
----
-
 ## 📂 Project Structure
 
 ```bash
@@ -66,5 +60,6 @@ npm install
 
 # Run the development server
 npm run dev
+
 
 
