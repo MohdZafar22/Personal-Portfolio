@@ -71,7 +71,7 @@ export default function About() {
 
               {/* Resume Button */}
               <motion.a
-                href="https://drive.google.com/file/d/1LYEXun9EwQ0H6-tnziTrLtEFU64B5Ork/view?usp=sharing"
+                href="https://drive.google.com/file/d/17YBcT-RGDtsIsP7x0m12JkhVULHev5t3/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 initial={{ opacity: 0, y: 20 }}

@@ -44,6 +44,36 @@ export default function Projects() {
       liveUrl: "https://resume-scan-ai-seven.vercel.app/",
       githubUrl: "https://github.com/MohdZafar22/AI-Resume-Score-Analyzer", // Add GitHub repo if available
     },
+    {
+      title: "Talksy Chat-App",
+      description:
+        "Talksy is a real-time chat application built with the MERN stack and Socket.IO 💬, featuring secure authentication 🔐 and seamless instant messaging ⚡. It showcases scalable backend architecture 🛠️ and a modern responsive UI 📱.", // Replace with actual image if available
+        image: "/onlineTyping.png",
+        technologies: [
+        "React.js",
+        "Node.js",
+        "MongoDB",
+        "Express.js",
+        "Jwt",
+        "Framer Motion",
+        "Tailwind",
+      ],
+      liveUrl: "https://github.com/MohdZafar22/Talksy",
+      githubUrl: "https://github.com/MohdZafar22/Talksy", // Add GitHub repo if available
+    },
+    {
+      title: "Personal Portfolio Website",
+      description:
+        "A modern and responsive portfolio website built with Next.js to professionally showcase my skills, projects, and journey as a Full-Stack Web Developer. ✨ Designed with clean UI, smooth animations, and optimized performance to build a strong personal brand and connect with exciting opportunities in tech. 💼🌐.",
+      image: "/portfolio.png",
+      technologies: [
+        "Next.js",
+        "Tailwind CSS",
+        "Framer Motion",
+      ],
+      liveUrl: "https://personal-portfolio-khaki-tau.vercel.app/",
+      githubUrl: "https://github.com/MohdZafar22/Personal-Portfolio", // Add GitHub repo if available
+    },
   ];
 
   return (
